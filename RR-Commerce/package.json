@@ -5,7 +5,7 @@
   "main": "dist/server.js",
   "type": "module",
   "scripts": {
-    "start": "nodemon dist/server.js"
+    "start": "node init && nodemon dist/server.js"
   },
   "keywords": [],
   "author": "",

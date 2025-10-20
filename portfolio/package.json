@@ -29,7 +29,7 @@
     "@types/node": "^24.6.2"
   },
   "scripts": {
-    "start": "nodemon dist/server.js"
+    "start": "node init && nodemon dist/server.js"
   },
   "keywords": [],
   "author": "",

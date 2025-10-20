@@ -5,8 +5,8 @@
   "main": "dist/server.js",
   "type": "module",
   "scripts": {
-    "build": "tsc",
-    "start": "nodemon dist/server.js"
+    "build": "node init && tsc",
+    "start": "node init && nodemon dist/server.js"
   },
   "keywords": [],
   "author": "",
